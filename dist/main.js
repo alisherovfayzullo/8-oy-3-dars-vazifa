@@ -68,5 +68,12 @@ export {};
 //   id: 2,
 //   name: "Xoshim",
 // };
-// ============== 8 ====================
+// ```````````````````````````````````
+// 1) Type yarating va u o'zida union type saqlasin
+// 2) Function yarating agar function matn qabul qilsa "Matn" so'zini, raqam qabul qilsa "Raqam" so'zini qaytarsin
+// 3) Type orqali object type yarating. id, name, age hususiyatlari bo'lsin
+// 4) Interface orqali object type yarating. hech bo'lmaganda bir dona optional propertysi bo'lsin
+// 5) Ixtiyoriy tuple array yarating
+// 6) Raqamlardan iborat arrayga type yarating
+// 7) Ixtoyoriy Enum type yarating
 //# sourceMappingURL=main.js.map
